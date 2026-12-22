@@ -15,7 +15,7 @@ scene.fog = new THREE.Fog(0x9bb5c5, 17, 48);
 
 const camera = new THREE.PerspectiveCamera(43, 1, 0.1, 100);
 const wideCamera = new THREE.Vector3(0, 5.8, 15.8);
-const lessonCamera = new THREE.Vector3(0, 4.5, 9.2);
+const lessonCamera = new THREE.Vector3(0, 4.8, 4.2);
 camera.position.copy(wideCamera);
 camera.lookAt(0, 2.1, 0);
 
