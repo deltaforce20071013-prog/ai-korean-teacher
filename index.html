@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#101827">
+  <title>KOREAN SENSEI AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+  {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+  </script>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="brand">KOREAN SENSEI <span>AI</span></div>
+      <div class="status"><i></i> VIRTUAL CLASSROOM</div>
+    </header>
+    <main>
+      <div id="classroom" aria-label="3D virtual classroom"></div>
+      <div id="intro" class="scene-label">
+        <div class="eyebrow">AI LANGUAGE STUDIO</div>
+        <h1>Yangi bilimlar olamiga xush kelibsiz</h1>
+        <p>Ustozlar sizni kutmoqda</p>
+      </div>
+      <section id="lessonUI" class="hidden" aria-live="polite">
+        <div class="board">
+          <div class="board-kicker">KOREAN • 01-DARS</div>
+          <h2>안녕하세요</h2>
+          <p class="roman">Annyeonghaseyo</p>
+          <p class="meaning">Salom / Assalomu alaykum</p>
+          <div class="board-divider"></div>
+          <p class="hint">Koreys tilida salomlashishning odobli shakli.</p>
+        </div>
+      </section>
+      <div class="teacher-tag tag-left hidden" id="tagLeft">SENSEI 01 · QAT’IY</div>
+      <div class="teacher-tag tag-right hidden" id="tagRight">SENSEI 02 · MEHRIBON</div>
+    </main>
+    <footer>
+      <div class="footer-note" id="footerNote">Ikki ustoz bilan tanishing</div>
+      <button id="startLesson">DARSNI BOSHLASH <span>↗</span></button>
+      <button id="backClass" class="secondary hidden">SINFXONAGA QAYTISH</button>
+    </footer>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
