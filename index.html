@@ -14,31 +14,29 @@
   <div id="app">
     <header>
       <div class="brand">KOREAN SENSEI <span>AI</span></div>
-      <div class="status"><i></i> VIRTUAL CLASSROOM</div>
+      <div class="status"><i></i><span id="statusText">VIRTUAL CLASSROOM</span></div>
     </header>
     <main>
       <div id="classroom" aria-label="3D virtual classroom"></div>
       <div id="intro" class="scene-label">
         <div class="eyebrow">AI LANGUAGE STUDIO</div>
         <h1>Yangi bilimlar olamiga xush kelibsiz</h1>
-        <p>Ustozlar sizni kutmoqda</p>
+        <p>Ikki robot ustoz bilan koreys tilini o‘rganing</p>
       </div>
-      <section id="lessonUI" class="hidden" aria-live="polite">
-        <div class="board">
-          <div class="board-kicker">KOREAN • 01-DARS</div>
-          <h2>안녕하세요</h2>
-          <p class="roman">Annyeonghaseyo</p>
-          <p class="meaning">Salom / Assalomu alaykum</p>
-          <div class="board-divider"></div>
-          <p class="hint">Koreys tilida salomlashishning odobli shakli.</p>
-        </div>
-      </section>
+      <div id="teacherCaption" class="teacher-caption hidden" aria-live="polite">
+        <span id="speakerName">SENSEI</span>
+        <p id="spokenText">Darsni boshlaymiz!</p>
+      </div>
+      <div id="voiceHint" class="voice-hint hidden">Gapirish uchun mikrofonni bosing</div>
       <div class="teacher-tag tag-left hidden" id="tagLeft">SENSEI 01 · QAT’IY</div>
-      <div class="teacher-tag tag-right hidden" id="tagRight">SENSEI 02 · MEHRIBON</div>
+      <div class="teacher-tag tag-right hidden" id="tagRight">SENSEI 02 · QUvNOQ</div>
     </main>
     <footer>
       <div class="footer-note" id="footerNote">Ikki ustoz bilan tanishing</div>
       <button id="startLesson">DARSNI BOSHLASH <span>↗</span></button>
+      <button id="voiceBtn" class="voice-button hidden" aria-label="Ovozli suhbatni boshlash">
+        <span class="mic-icon">🎙</span><span id="voiceLabel">GAPIRISH</span>
+      </button>
       <button id="backClass" class="secondary hidden">SINFXONAGA QAYTISH</button>
     </footer>
   </div>
