@@ -19,7 +19,7 @@ main{position:relative;flex:1;min-height:0;overflow:hidden}
 .teacher-tag{position:absolute;top:15%;font-size:9px;letter-spacing:1.2px;color:#e5f5ff;background:#10253ac9;border:1px solid #8ed9e655;border-radius:20px;padding:8px 12px;pointer-events:none}
 .tag-left{left:3%}.tag-right{right:3%}
 .hidden{display:none!important}
-footer{min-height:76px;flex:0 0 auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0c1725f2;border-top:1px solid #ffffff12;z-index:5}
+footer{position:relative;min-height:76px;flex:0 0 auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0c1725f2;border-top:1px solid #ffffff12;z-index:5}
 .footer-note{font-size:11px;color:#9db2c5}
 button{border:1px solid #75e0ed55;border-radius:12px;padding:13px 20px;background:linear-gradient(110deg,#147d9d,#2368a8);color:white;font:700 11px 'DM Sans',sans-serif;letter-spacing:.8px;box-shadow:0 8px 25px #087b9c35;cursor:pointer}
 button span{font-size:15px;margin-left:9px}
